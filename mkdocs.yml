@@ -1,0 +1,55 @@
+site_name: "n8n Docs Demo"
+site_description: "Value-First Documentation Demo"
+
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: white
+    accent: deep purple
+  font:
+    text: Inter
+    code: Roboto Mono
+  features:
+    - content.code.copy
+    - content.tabs.link
+    - navigation.footer
+    - navigation.path
+    - navigation.sections
+    - navigation.tabs
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.suggest
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: false
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+
+nav:
+  - Home: index.md
+  - For Content Creators:
+    - Overview: creators/index.md
+    - Automation Stack: creators/stack.md
+  - Two Audiences: comparison.md
